@@ -1,7 +1,7 @@
 name: UCEAP TFA
 type: module
 description: UCEAP functionality for TFA
-core_version_requirement: ^9 || ^10
+core_version_requirement: ^9 || ^10 || ^11
 package: UCEAP
 dependencies:
   - drupal:tfa
